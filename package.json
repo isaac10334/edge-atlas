@@ -1,0 +1,16 @@
+{
+  "name": "edge-tab-viewer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5179 --strictPort",
+    "build": "vite build",
+    "start": "node scripts/start.mjs",
+    "preview": "node scripts/start.mjs",
+    "test": "node --test scripts/model.test.mjs scripts/export.test.mjs",
+    "test:ui": "node scripts/test-ui.mjs"
+  },
+  "dependencies": { "react": "^19.2.0", "react-dom": "^19.2.0" },
+  "devDependencies": { "vite": "^7.2.0", "@playwright/test": "^1.56.0" }
+}

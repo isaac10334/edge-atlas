@@ -1,0 +1,32 @@
+# Private workspace, public code. Review each new path before allowing it.
+*
+!/.gitignore
+!/AGENTS.md
+!/SECURITY.md
+!/EXPORT.md
+!/README.md
+!/Open Edge Atlas.cmd
+!/index.html
+!/package.json
+!/pnpm-lock.yaml
+!/pnpm-workspace.yaml
+!/vite.config.js
+!/src/
+!/src/main.jsx
+!/src/Views.jsx
+!/src/model.js
+!/src/ExportDialog.jsx
+!/src/export.js
+!/src/style.css
+!/scripts/
+!/scripts/export.py
+!/scripts/leveldb.py
+!/scripts/sync_export.py
+!/scripts/server.py
+!/scripts/open.py
+!/scripts/start.mjs
+!/scripts/test_export.py
+!/scripts/test_server.py
+!/scripts/export.test.mjs
+!/scripts/model.test.mjs
+!/scripts/test-ui.mjs
